@@ -1,0 +1,480 @@
+[Script Info]
+Title: English (US)
+Original Script: happinet  [http://www.crunchyroll.com/user/happinet]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,0020,0020,0018,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,2,2,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+Style: Flashback - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,8,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.94,0:00:07.77,Main,Yumiko,0000,0000,0000,,Why? Why?! Why can't I do it?
+Dialogue: 0,0:00:07.77,0:00:09.50,Main,Yumiko,0000,0000,0000,,I didn't try hard enough!
+Dialogue: 0,0:00:09.50,0:00:11.23,Main,Yumiko,0000,0000,0000,,I didn't understand it well enough!
+Dialogue: 0,0:00:11.23,0:00:13.29,Main,Yumiko,0000,0000,0000,,I wasn't good enough!
+Dialogue: 0,0:00:14.02,0:00:15.08,Main,Yumiko,0000,0000,0000,,It hurts!
+Dialogue: 0,0:00:15.78,0:00:18.23,Main,Yumiko,0000,0000,0000,,It hurts, it hurts, it hurts!
+Dialogue: 0,0:00:19.11,0:00:22.07,Main,Yumiko,0000,0000,0000,,Damn it! Damn it...
+Dialogue: 0,0:00:23.58,0:00:27.47,Main,Yumiko,0000,0000,0000,,I hate this. I really hate this.
+Dialogue: 0,0:00:32.25,0:00:33.74,Main,Yumiko,0000,0000,0000,,Watanabe...
+Dialogue: 0,0:00:36.72,0:00:38.71,Main,Yumiko,0000,0000,0000,,This isn't the end.
+Dialogue: 0,0:00:39.47,0:00:41.29,Main,Yumiko,0000,0000,0000,,I won't let it end like this!
+Dialogue: 0,0:00:58.89,0:01:05.57,Main,sign,0000,0000,0000,,{\fad(1,937)\fs20\fnTimes New Roman\an6\bord0\shad0\c&H3E4846&\frx90\t(28,1529,\frx0)\blur0.1\t(5783,6701,\blur2)\pos(303.5,44.5)}The Many Sides of\NVoice Actor Radio
+Dialogue: 1,0:00:58.89,0:01:05.57,Main,sign,0000,0000,0000,,{\fad(1,937)\fs20\fnTimes New Roman\an6\bord0\shad0\c&H9DCD6B&\frx90\t(28,1529,\frx0)\blur0.1\t(5783,6701,\blur2)\pos(303.5,44.5)\clip(m 310 30 l 160 30 160 20 309 20 310 68 160 68 160 59 310 59)}The Many Sides of\N{\c&H9987E9&}Voice Actor Radio
+Dialogue: 0,0:02:13.48,0:02:17.49,Main,sign,0000,0000,0000,,{\fad(480,480)\an3\fnArial Black\bord1\fs16\shad2\c&HFAFBF7&\3c&H1D1C18&\pos(608.571,315)\4c&H1D1C18&}#09 Yuhi and Yasumi and Christmas
+Dialogue: 0,0:02:15.94,0:02:17.92,Main - Top,Kagasaki,0000,0000,0000,,I'm sorry, Yumiko.
+Dialogue: 0,0:02:15.94,0:02:20.74,Main,sign,0000,0000,0000,,{\fnArial\fs14\b1\c&H09260E&\shad0\fax-.1\3c&H59B785&\4c&H2B5E3F&\pos(341.333,205.333)\frz151.5}Illusionary Mecha Soldier Phantom\N{\fs10}Episode 12
+Dialogue: 0,0:02:17.92,0:02:20.74,Main,Kagasaki,0000,0000,0000,,I wanted to be at the studio for {\i1}Phantom{\i0},
+Dialogue: 0,0:02:21.04,0:02:23.12,Main,Kagasaki,0000,0000,0000,,but the end of the year is always so...
+Dialogue: 0,0:02:23.12,0:02:24.19,Main,Yumiko,0000,0000,0000,,Kagasaki-san,
+Dialogue: 0,0:02:24.19,0:02:27.08,Main,Yumiko,0000,0000,0000,,I'm sorry to ask when you're so busy,\N but I need your help.
+Dialogue: 0,0:02:27.31,0:02:30.23,Main,Yumiko,0000,0000,0000,,The recording session today\Ndidn't go well at all.
+Dialogue: 0,0:02:30.23,0:02:32.08,Main,Kagasaki,0000,0000,0000,,I heard.
+Dialogue: 0,0:02:32.08,0:02:34.15,Main,Yumiko,0000,0000,0000,,I want you to listen to my acting.
+Dialogue: 0,0:02:34.15,0:02:36.71,Main,Yumiko,0000,0000,0000,,I'll tell you what the sound \Ndirector said as well,
+Dialogue: 0,0:02:37.71,0:02:40.35,Main,Yumiko,0000,0000,0000,,so please tell me what I should do.
+Dialogue: 0,0:02:50.38,0:02:51.69,Main,Yumiko,0000,0000,0000,,How was it?
+Dialogue: 0,0:02:52.76,0:02:55.55,Main,Kagasaki,0000,0000,0000,,And he said that wasn't good enough?
+Dialogue: 0,0:02:56.90,0:02:59.45,Main,Kagasaki,0000,0000,0000,,This is just my interpretation,
+Dialogue: 0,0:02:59.45,0:03:04.79,Main,Kagasaki,0000,0000,0000,,but I think what resonated with the sound \Ndirector was your acting in that audition.
+Dialogue: 0,0:03:04.79,0:03:06.71,Main,Yumiko,0000,0000,0000,,Y-Yeah.
+Dialogue: 0,0:03:06.71,0:03:10.17,Main,Yumiko,0000,0000,0000,,He told me to elevate\N my acting from the audition.
+Dialogue: 0,0:03:10.64,0:03:12.67,Main,Yumiko,0000,0000,0000,,But that's what I did!
+Dialogue: 0,0:03:12.67,0:03:15.11,Main,Yumiko,0000,0000,0000,,I wasn't well prepared for the audition,
+Dialogue: 0,0:03:15.11,0:03:17.67,Main,Yumiko,0000,0000,0000,,so I really wasn't at the top of my game.
+Dialogue: 0,0:03:17.67,0:03:19.96,Main,Yumiko,0000,0000,0000,,That's why I practiced so much and—
+Dialogue: 0,0:03:19.96,0:03:20.95,Main,Kagasaki,0000,0000,0000,,Hold on.
+Dialogue: 0,0:03:21.82,0:03:23.37,Main,Kagasaki,0000,0000,0000,,That's not it.
+Dialogue: 0,0:03:23.37,0:03:27.44,Main,Kagasaki,0000,0000,0000,,My point is that your acting when you \N{\i1}weren't{\i0} prepared was good.
+Dialogue: 0,0:03:27.44,0:03:28.35,Main,Yumiko,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:28.35,0:03:31.56,Main,Yumiko,0000,0000,0000,,Are you saying I shouldn't have practiced?
+Dialogue: 0,0:03:31.56,0:03:33.07,Main,Kagasaki,0000,0000,0000,,That's not what I mean.
+Dialogue: 0,0:03:33.07,0:03:37.09,Main,Kagasaki,0000,0000,0000,,It's good that you understand the character \Nand tried adding layers to your performance.
+Dialogue: 0,0:03:37.09,0:03:40.92,Main,Kagasaki,0000,0000,0000,,But I think you might have been\N trying too hard to act.
+Dialogue: 0,0:03:40.92,0:03:42.78,Main,Yumiko,0000,0000,0000,,Trying too hard to act?
+Dialogue: 0,0:03:42.78,0:03:43.79,Main,Kagasaki,0000,0000,0000,,Yeah.
+Dialogue: 0,0:03:43.79,0:03:44.96,Main,Kagasaki,0000,0000,0000,,Think of it this way.
+Dialogue: 0,0:03:44.96,0:03:48.42,Main,Kagasaki,0000,0000,0000,,At a live concert where\Nan actor sings as a character...
+Dialogue: 0,0:03:48.42,0:03:51.37,Main,Kagasaki,0000,0000,0000,,For you, let's say Mari from {\i1}Plastic Girls{\i0}.
+Dialogue: 0,0:03:51.72,0:03:53.50,Main,Kagasaki,0000,0000,0000,,From the perspective of the actor,
+Dialogue: 0,0:03:53.50,0:03:55.97,Main,Kagasaki,0000,0000,0000,,{\i1}where{\i0} is the character you're playing?
+Dialogue: 0,0:03:55.97,0:03:58.32,Main,Yumiko,0000,0000,0000,,Oh, you're talking about how when we sing,
+Dialogue: 0,0:03:58.32,0:04:01.17,Main,Yumiko,0000,0000,0000,,for some actors,\Nthey approximate the character,
+Dialogue: 0,0:04:01.17,0:04:06.60,Main,Yumiko,0000,0000,0000,,and for others, they inhabit the character\Nor wear it like a cloak.
+Dialogue: 0,0:04:06.96,0:04:09.82,Main,Yumiko,0000,0000,0000,,I think I'm the cloak type...
+Dialogue: 0,0:04:09.82,0:04:10.90,Main,Kagasaki,0000,0000,0000,,Exactly.
+Dialogue: 0,0:04:11.28,0:04:14.74,Main,Kagasaki,0000,0000,0000,,In your concerts, you're attuned to Mari,
+Dialogue: 0,0:04:14.74,0:04:17.03,Main,Kagasaki,0000,0000,0000,,so you don't think, "I need to act."
+Dialogue: 0,0:04:17.03,0:04:18.06,Main,Yumiko,0000,0000,0000,,Yeah.
+Dialogue: 0,0:04:18.81,0:04:23.09,Main,Kagasaki,0000,0000,0000,,And at the audition, you weren't just\N"desperately acting as Shirayuri."
+Dialogue: 0,0:04:23.09,0:04:25.96,Main,Kagasaki,0000,0000,0000,,That resonated with the sound director.
+Dialogue: 0,0:04:25.96,0:04:30.35,Main,Kagasaki,0000,0000,0000,,But now you're obviously \Ntrying to act as Shirayuri.
+Dialogue: 0,0:04:31.19,0:04:32.91,Main,Yumiko,0000,0000,0000,,You might be right.
+Dialogue: 0,0:04:33.34,0:04:37.27,Main,Yumiko,0000,0000,0000,,But then what should I do?
+Dialogue: 0,0:04:37.27,0:04:38.98,Main,Kagasaki,0000,0000,0000,,Don't try to act.
+Dialogue: 0,0:04:38.98,0:04:40.12,Main,Kagasaki,0000,0000,0000,,Summon her.
+Dialogue: 0,0:04:40.43,0:04:46.25,Main,Kagasaki,0000,0000,0000,,Shirayuri's strong emotions are something \Nyou should be able to understand.
+Dialogue: 0,0:04:46.25,0:04:49.28,Main,Kagasaki,0000,0000,0000,,Superimpose her over you, \Nwear her character like a cloak,
+Dialogue: 0,0:04:49.28,0:04:51.77,Main,Kagasaki,0000,0000,0000,,and just talk into the mic.
+Dialogue: 0,0:04:51.77,0:04:52.89,Main,sign,0000,0000,0000,,{\fnTimes New Roman\fs12\an4\c&H636363&\3c&HF8FCF9&\4c&HF8FCF9&}Sakuraba Hatsune: Yugure Yuhi\NEma Cruckoo: Ono Mari\NSofia White: Mori Kaori\NOliver A. Blue: Fujimoto Daisuke\NMeria: Hoshizora Miage\NShirayuri Mei: Utatane Yasumi\NMechanic A:\NMechanic B:\NPilot A:\NPilot B:\NPilot C:
+Dialogue: 0,0:04:52.89,0:04:56.85,Main,sign,0000,0000,0000,,{\fnTimes New Roman\an4\c&H636363&\3c&HF8FCF9&\4c&HF8FCF9&\b1}Yugure Yuhi\NOno Mari\NMori Kaori\NFujimoto Daisuke\NHoshizora Miage\NUtatane Yasumi
+Dialogue: 0,0:04:53.13,0:04:56.24,Main,Kagasaki,0000,0000,0000,,I'm sure being surrounded by veterans\Nmakes you nervous, too.
+Dialogue: 0,0:04:57.23,0:04:58.62,Main,Kagasaki,0000,0000,0000,,Hey, Yumiko.
+Dialogue: 0,0:04:58.62,0:05:01.10,Main,Kagasaki,0000,0000,0000,,If there's something \Nabout your acting that you—
+Dialogue: 0,0:05:02.57,0:05:05.70,Main,sign,0000,0000,0000,,{\fnArial\fs16\b1\an8\shad0\c&H09260E&\3c&H59B785&\4c&H2B5E3F&}Illusionary Mecha Soldier Phantom\N{\fs10}Episode 12
+Dialogue: 0,0:05:03.33,0:05:05.68,Main,Kagasaki,0000,0000,0000,,No, never mind.
+Dialogue: 0,0:05:06.08,0:05:09.43,Main,Kagasaki,0000,0000,0000,,You can't go asking your rival for help.
+Dialogue: 0,0:05:09.90,0:05:12.37,Main,Kagasaki,0000,0000,0000,,More importantly, a warning.
+Dialogue: 0,0:05:12.37,0:05:13.95,Main,Kagasaki,0000,0000,0000,,Knowing you,
+Dialogue: 0,0:05:13.95,0:05:18.13,Main,Kagasaki,0000,0000,0000,,you're planning to practice like crazy\Nuntil the next recording after New Year's.
+Dialogue: 0,0:05:18.36,0:05:20.48,Main,Yumiko,0000,0000,0000,,Yes, that was my goal.
+Dialogue: 0,0:05:20.48,0:05:22.57,Main,Kagasaki,0000,0000,0000,,I forbid you from going too hard.
+Dialogue: 0,0:05:22.57,0:05:23.34,Main,Yumiko,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:23.34,0:05:24.92,Main,Kagasaki,0000,0000,0000,,I know you.
+Dialogue: 0,0:05:24.92,0:05:27.89,Main,Kagasaki,0000,0000,0000,,Once you focus on this, \Nyou won't be able to see anything else.
+Dialogue: 0,0:05:28.80,0:05:31.56,Main,Kagasaki,0000,0000,0000,,Getting tunnel vision is a bad habit of yours.
+Dialogue: 0,0:05:31.56,0:05:32.25,Main,Yumiko,0000,0000,0000,,But...
+Dialogue: 0,0:05:32.25,0:05:36.86,Main,Kagasaki,0000,0000,0000,,Desperate people can only do desperate work.
+Dialogue: 0,0:05:36.86,0:05:39.84,Main,Kagasaki,0000,0000,0000,,Do your work right, have some fun,
+Dialogue: 0,0:05:39.84,0:05:41.97,Main,Kagasaki,0000,0000,0000,,and then get in some real training.
+Dialogue: 0,0:05:41.97,0:05:43.04,Main,Kagasaki,0000,0000,0000,,Got it?
+Dialogue: 0,0:05:43.43,0:05:45.11,Main,Yumiko,0000,0000,0000,,Understood...
+Dialogue: 0,0:05:48.28,0:05:50.91,Main,sign,0000,0000,0000,,{\an9\shad0\bord0\fnArial Black\pos(288.666,13.334)\c&HC8D3B3&}December 24th
+Dialogue: 0,0:05:49.28,0:05:50.91,Main,Wakana,0000,0000,0000,,Yumiko?
+Dialogue: 0,0:05:51.41,0:05:53.27,Main,Wakana,0000,0000,0000,,Yumiko, you there?
+Dialogue: 0,0:05:53.70,0:05:55.40,Main,Yumiko,0000,0000,0000,,Oh, Wakana...
+Dialogue: 0,0:05:55.40,0:05:56.56,Main,Wakana,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:05:56.56,0:05:58.67,Main,Wakana,0000,0000,0000,,Homeroom's already over.
+Dialogue: 0,0:05:58.67,0:06:00.62,Main,Yumiko,0000,0000,0000,,Oh, right. My bad.
+Dialogue: 0,0:06:02.55,0:06:03.97,Main,Wakana,0000,0000,0000,,Say, Yumiko.
+Dialogue: 0,0:06:03.97,0:06:05.50,Main,Wakana,0000,0000,0000,,You don't have work today, right?
+Dialogue: 0,0:06:05.50,0:06:07.10,Main,Wakana,0000,0000,0000,,Wanna go somewhere fun?
+Dialogue: 0,0:06:08.01,0:06:09.98,Main,Yumiko,0000,0000,0000,,Nah, I can't—
+Dialogue: 0,0:06:10.26,0:06:12.80,Flashback - Italics,Kagasaki,0000,0000,0000,,I forbid you from going too hard.
+Dialogue: 0,0:06:15.01,0:06:16.72,Main,Yumiko,0000,0000,0000,,Actually, I'd love that.
+Dialogue: 0,0:06:16.72,0:06:17.92,Main,Yumiko,0000,0000,0000,,Where should we go?
+Dialogue: 0,0:06:19.00,0:06:21.56,Main,Wakana,0000,0000,0000,,Hmm, how about karaoke?
+Dialogue: 0,0:06:21.56,0:06:23.44,Main,GirlA,0000,0000,0000,,Yumiko, you can hang out today?
+Dialogue: 0,0:06:23.44,0:06:24.15,Main,Yumiko,0000,0000,0000,,Yeah.
+Dialogue: 0,0:06:24.15,0:06:25.42,Main,GirlB,0000,0000,0000,,It's been ages.
+Dialogue: 0,0:06:25.42,0:06:26.66,Main,GirlB,0000,0000,0000,,Can I come, too?
+Dialogue: 0,0:06:26.66,0:06:27.65,Main,Yumiko,0000,0000,0000,,Of course.
+Dialogue: 0,0:06:27.65,0:06:29.88,Main,Wakana,0000,0000,0000,,All right, then let's have a Christmas party!
+Dialogue: 0,0:06:29.88,0:06:31.65,Main,Wakana,0000,0000,0000,,Everybody who wants to come, gather up!
+Dialogue: 0,0:06:31.65,0:06:32.59,Main,GirlC,0000,0000,0000,,I'm in, I'm in!
+Dialogue: 0,0:06:32.59,0:06:33.37,Main,GIrlD,0000,0000,0000,,Me, too!
+Dialogue: 0,0:06:33.37,0:06:36.49,Main,GuyW,0000,0000,0000,,Kawagishi, does that include us guys?
+Dialogue: 0,0:06:36.82,0:06:38.40,Main,Wakana,0000,0000,0000,,Sheesh, fine.
+Dialogue: 0,0:06:38.40,0:06:39.54,Main,Wakana,0000,0000,0000,,You can come, too.
+Dialogue: 0,0:06:39.54,0:06:41.68,Main,GuyY,0000,0000,0000,,Sweet, I'm so excited!
+Dialogue: 0,0:06:44.09,0:06:45.57,Main,Wakana,0000,0000,0000,,Hey, Yumiko.
+Dialogue: 0,0:06:45.57,0:06:47.64,Main,Wakana,0000,0000,0000,,You think Watanabe-chan would come?
+Dialogue: 0,0:06:47.64,0:06:50.50,Main,Yumiko,0000,0000,0000,,Wha? Yeah, I really doubt it.
+Dialogue: 0,0:06:50.50,0:06:53.95,Main,Wakana,0000,0000,0000,,I super wanna do karaoke \Nwith Watanabe-chan!
+Dialogue: 0,0:06:53.95,0:06:55.94,Main,Wakana,0000,0000,0000,,At least try inviting her!
+Dialogue: 0,0:06:55.94,0:06:57.15,Main,Yumiko,0000,0000,0000,,Ugh.
+Dialogue: 0,0:06:57.76,0:07:01.30,Main - Italics,Yumiko(m),0000,0000,0000,,I can't turn down Wakana...
+Dialogue: 0,0:07:03.05,0:07:05.04,Main,Yumiko,0000,0000,0000,,Wait a sec, Watanabe!
+Dialogue: 0,0:07:08.41,0:07:09.52,Main,Chika,0000,0000,0000,,Okay...
+Dialogue: 0,0:07:11.05,0:07:12.18,Main,Chika,0000,0000,0000,,What is it?
+Dialogue: 0,0:07:12.18,0:07:13.57,Main,Yumiko,0000,0000,0000,,Have any plans today?
+Dialogue: 0,0:07:14.10,0:07:15.75,Main,Chika,0000,0000,0000,,Not really.
+Dialogue: 0,0:07:15.75,0:07:19.43,Main,Yumiko,0000,0000,0000,,All right, Watanabe-san is \Njoining us for karaoke!
+Dialogue: 0,0:07:19.43,0:07:20.67,Main - Top,All,0000,0000,0000,,Wow!
+Dialogue: 0,0:07:19.43,0:07:21.66,Main,Chika,0000,0000,0000,,Don't be stupid. As if I'd join—
+Dialogue: 0,0:07:21.68,0:07:23.11,Main,GirlA,0000,0000,0000,,You're coming, Watanabe-san?
+Dialogue: 0,0:07:23.11,0:07:24.11,Main,GirlA,0000,0000,0000,,That's ultra rare!
+Dialogue: 0,0:07:24.11,0:07:25.40,Main,GirlD,0000,0000,0000,,What will you sing?
+Dialogue: 0,0:07:25.40,0:07:27.56,Main,GirlC,0000,0000,0000,,Aren't you also a voice actress?
+Dialogue: 0,0:07:27.56,0:07:30.05,Main,GirlC,0000,0000,0000,,It'd be so cool if you \Ndid a duet with Yumiko.
+Dialogue: 0,0:07:30.05,0:07:31.75,Main,Chika,0000,0000,0000,,No, I...
+Dialogue: 0,0:07:31.75,0:07:34.88,Main,Kimura,0000,0000,0000,,Well, m-maybe I'll come along, too.
+Dialogue: 0,0:07:34.88,0:07:36.66,Main,GuyW,0000,0000,0000,,Let's just all go!
+Dialogue: 0,0:07:37.23,0:07:39.47,Main,Wakana,0000,0000,0000,,I'll make a reservation, then!
+Dialogue: 0,0:07:39.47,0:07:42.67,Main,Yumiko,0000,0000,0000,,You're perfectly free\Nto dislike events like this,
+Dialogue: 0,0:07:42.67,0:07:46.37,Main,Yumiko,0000,0000,0000,,but I won't let you scoff at them\Nwithout ever having tried one.
+Dialogue: 0,0:07:46.37,0:07:50.04,Main,Yumiko,0000,0000,0000,,I bet you've never even been.
+Dialogue: 0,0:07:50.74,0:07:52.57,Main,Wakana,0000,0000,0000,,I got us a reservation!
+Dialogue: 0,0:07:52.57,0:07:54.18,Main,All,0000,0000,0000,,Nice!
+Dialogue: 0,0:07:54.18,0:07:55.55,Main,All,0000,0000,0000,,Thanks!
+Dialogue: 0,0:07:56.98,0:07:59.62,Main,Wakana,0000,0000,0000,,You seem kinda down lately.
+Dialogue: 0,0:07:59.62,0:08:00.84,Main,Yumiko,0000,0000,0000,,Really?
+Dialogue: 0,0:08:00.84,0:08:03.71,Main,Wakana,0000,0000,0000,,Yeah. Is it something you can't talk about?
+Dialogue: 0,0:08:05.35,0:08:08.73,Main,Yumiko,0000,0000,0000,,My last recording session totally sucked.
+Dialogue: 0,0:08:08.73,0:08:12.69,Main,Yumiko,0000,0000,0000,,I'm working hard so I can make \Nup for it next time.
+Dialogue: 0,0:08:13.05,0:08:16.36,Main,Yumiko,0000,0000,0000,,But sometimes I think\N about how I screwed up...
+Dialogue: 0,0:08:16.36,0:08:18.04,Main,Wakana,0000,0000,0000,,I see.
+Dialogue: 0,0:08:18.04,0:08:22.85,Main,Yumiko,0000,0000,0000,,So you inviting me out is a great \Nopportunity to clear my head.
+Dialogue: 0,0:08:22.85,0:08:27.54,Main,Wakana,0000,0000,0000,,I'm so glad. I was worried you\Nwere just doing this for my sake.
+Dialogue: 0,0:08:27.54,0:08:30.74,Main,Wakana,0000,0000,0000,,Like, what if I was forcing \Nyou to come along?
+Dialogue: 0,0:08:31.48,0:08:33.60,Main,Yumiko,0000,0000,0000,,I wouldn't come if I didn't want to.
+Dialogue: 0,0:08:33.60,0:08:36.81,Main,Yumiko,0000,0000,0000,,After all this time,\N I'm not putting myself out for you.
+Dialogue: 0,0:08:41.49,0:08:44.34,Main,Wakana,0000,0000,0000,,Hey, it's pretty spacious!
+Dialogue: 0,0:08:44.34,0:08:46.43,Main - Top + Italics,Otome,0000,0000,0000,,Welcome, guests!
+Dialogue: 0,0:08:46.43,0:08:49.16,Main - Top + Italics,Otome,0000,0000,0000,,I'm Sakuranamiki Otome from Heart Tart.
+Dialogue: 0,0:08:49.16,0:08:50.65,Main - Top + Italics,Yuhi,0000,0000,0000,,I'm Yugure Yuhi.
+Dialogue: 0,0:08:50.96,0:08:52.54,Main - Top + Italics,Yasumi,0000,0000,0000,,And I'm Utatane Yasumi.
+Dialogue: 0,0:08:50.96,0:08:55.43,Main,TV,0000,0000,0000,,{\fnArial\fs14\shad1\fry20\pos(283.333,239.334)\bord1\c&HFEFBF9&\3c&H7F7F7F&\4c&H7F7F7F&}Heart Tart
+Dialogue: 0,0:08:50.96,0:08:55.43,Main,TV,0000,0000,0000,,{\fnArial\fs10\shad0\bord1\c&H7F7F7F&\3c&HEBECE8&\4c&H7F7F7F&\frx0\fry16\pos(427.999,238.667)\frz0.6492}Yugure Yuhi
+Dialogue: 0,0:08:50.96,0:08:55.43,Main,TV,0000,0000,0000,,{\fnArial\fs12\shad0\fry20\bord0\fax-.1\c&H7F7F7F&\3c&H7F7F7F&\4c&H7F7F7F&\pos(357.999,309.334)\frz5.204}"Sakura Colored" already selling well!
+Dialogue: 0,0:08:52.54,0:08:56.01,Main - Top + Italics,Otome,0000,0000,0000,,We just released our second single!
+Dialogue: 0,0:08:55.41,0:08:57.83,Main,GIrlA,0000,0000,0000,,Wait, isn't that you, Yumiko?
+Dialogue: 0,0:08:57.83,0:09:00.26,Main,Yumiko,0000,0000,0000,,Oh, yeah. We shot that the other day.
+Dialogue: 0,0:09:00.26,0:09:03.25,Main,GuyY,0000,0000,0000,,Wow, you really are a voice actress!
+Dialogue: 0,0:09:03.25,0:09:04.73,Main,GirlC,0000,0000,0000,,Watanabe-san, too!
+Dialogue: 0,0:09:06.09,0:09:07.30,Main,Wakana,0000,0000,0000,,Okay, okay.
+Dialogue: 0,0:09:07.30,0:09:10.70,Main,Wakana,0000,0000,0000,,I'm ordering, so decide what you want!
+Dialogue: 0,0:09:11.45,0:09:13.73,Main,GuyX,0000,0000,0000,,Yeah! Thank you!
+Dialogue: 0,0:09:13.73,0:09:16.16,Main,GuyW,0000,0000,0000,,We hope you enjoyed our song!
+Dialogue: 0,0:09:16.16,0:09:17.97,Main,Wakana,0000,0000,0000,,Who's next?
+Dialogue: 0,0:09:17.97,0:09:19.12,Main,GirlA,0000,0000,0000,,Over here!
+Dialogue: 0,0:09:19.12,0:09:21.08,Main,GirlA,0000,0000,0000,,This is gonna be great!
+Dialogue: 0,0:09:21.80,0:09:24.35,Main,GirlC,0000,0000,0000,,Yumiko, you haven't sung yet!
+Dialogue: 0,0:09:24.35,0:09:27.02,Main,Yumiko,0000,0000,0000,,Yeah, I can't decide.
+Dialogue: 0,0:09:28.08,0:09:32.38,Main,Wakana,0000,0000,0000,,Watanabe-chan, the anime you're \Nin was trending online.
+Dialogue: 0,0:09:32.38,0:09:34.59,Main,Wakana,0000,0000,0000,,Y'know, the one with the robots.
+Dialogue: 0,0:09:34.59,0:09:36.17,Main,Chika,0000,0000,0000,,You mean {\i1}Phantom{\i0}?
+Dialogue: 0,0:09:36.17,0:09:38.55,Main,Chika,0000,0000,0000,,Well, that's because the director is famous.
+Dialogue: 0,0:09:38.55,0:09:41.46,Main,Wakana,0000,0000,0000,,Huh. Is it any good?
+Dialogue: 0,0:09:42.89,0:09:43.81,Main,GirlD,0000,0000,0000,,Wakana!
+Dialogue: 0,0:09:43.81,0:09:45.65,Main,GirlD,0000,0000,0000,,Want to sing this with me?
+Dialogue: 0,0:09:45.65,0:09:46.72,Main,Wakana,0000,0000,0000,,Huh?
+Dialogue: 0,0:09:46.72,0:09:48.25,Main,Wakana,0000,0000,0000,,Just a second!
+Dialogue: 0,0:09:54.40,0:09:56.04,Main,Wakana,0000,0000,0000,,Yumiko!
+Dialogue: 0,0:09:56.04,0:09:59.85,Main,Wakana,0000,0000,0000,,Watanabe-chan isn't having any fun at all!
+Dialogue: 0,0:09:59.85,0:10:03.22,Main,Wakana,0000,0000,0000,,She's not smiling,\N and she'll barely even talk!
+Dialogue: 0,0:10:03.22,0:10:05.10,Main,Wakana,0000,0000,0000,,She must be so bored...
+Dialogue: 0,0:10:05.10,0:10:07.90,Main,Yumiko,0000,0000,0000,,What? She's actually in a pretty good mood.
+Dialogue: 0,0:10:07.90,0:10:08.83,Main,Wakana,0000,0000,0000,,Really?
+Dialogue: 0,0:10:08.83,0:10:09.90,Main,Yumiko,0000,0000,0000,,Yeah.
+Dialogue: 0,0:10:09.90,0:10:12.89,Main,Yumiko,0000,0000,0000,,I mean, I was just thinking\N you did a great job.
+Dialogue: 0,0:10:12.89,0:10:15.54,Main,Wakana,0000,0000,0000,,I see. But you know...
+Dialogue: 0,0:10:15.54,0:10:20.18,Main,Wakana,0000,0000,0000,,Since we're at karaoke,\N I really want her to sing at least once.
+Dialogue: 0,0:10:20.18,0:10:23.15,Main,Wakana,0000,0000,0000,,She didn't even respond \Nwhen I asked her to!
+Dialogue: 0,0:10:23.15,0:10:25.00,Main,Wakana,0000,0000,0000,,I'd love to hear it...
+Dialogue: 0,0:10:25.00,0:10:27.82,Main,Wakana,0000,0000,0000,,Yumiko, can't you do something?
+Dialogue: 0,0:10:37.52,0:10:38.57,Main,GirlB,0000,0000,0000,,Who's this?
+Dialogue: 0,0:10:38.57,0:10:40.46,Main,Yumiko,0000,0000,0000,,Yours truly!
+Dialogue: 0,0:10:41.06,0:10:43.44,Main,GirlD,0000,0000,0000,,Oh, I've heard this before.
+Dialogue: 0,0:10:41.28,0:10:44.74,Main,sign,0000,0000,0000,,{\pos(439.333,166)\fnArial Black\c&HFEFFF9&\4c&HFEFFF9&\3c&HDF9BDB&}With Our Fingers Intertwined
+Dialogue: 0,0:10:41.28,0:10:44.74,Main,sign,0000,0000,0000,,{\fnArial\fs16\shad0\c&HFEFFF9&\4c&HFEFFF9&\3c&H939390&\pos(491.999,257.333)}Narumiya Yukino (Yugure Yuhi)
+Dialogue: 0,0:10:43.44,0:10:44.75,Main,GuyX,0000,0000,0000,,It's from an anime, right?
+Dialogue: 0,0:10:44.75,0:10:46.46,Main,GuyX,0000,0000,0000,,My older sister watched it.
+Dialogue: 0,0:10:46.46,0:10:49.88,Main,GirlC,0000,0000,0000,,Isn't Yugure Yuhi our Watanabe-san?
+Dialogue: 0,0:10:50.32,0:10:54.57,Main,Kimura,0000,0000,0000,,Y-Yasu-Yasu is covering Yuhime's song?!
+Dialogue: 0,0:10:55.75,0:11:01.26,Main,Song,0000,0000,0000,,Resigned, I ignored the rain shower
+Dialogue: 0,0:11:01.26,0:11:09.55,Main,Song,0000,0000,0000,,As I run away, behind my back,\N a single rainbow forms
+Dialogue: 0,0:11:12.06,0:11:17.06,Main,Song,0000,0000,0000,,Your voice...
+Dialogue: 0,0:11:17.06,0:11:20.25,Main,Song,0000,0000,0000,,takes this hand
+Dialogue: 0,0:11:20.25,0:11:22.71,Main,Song,0000,0000,0000,,toward the light
+Dialogue: 0,0:11:22.71,0:11:27.91,Main,Song,0000,0000,0000,,You brought me out of the darkness!
+Dialogue: 0,0:11:27.91,0:11:33.51,Main,Song,0000,0000,0000,,Now I can face any tomorrow without any fear
+Dialogue: 0,0:11:33.51,0:11:38.56,Main,Song,0000,0000,0000,,You kept holding my hand and smiled
+Dialogue: 0,0:11:38.56,0:11:42.67,Main,Song,0000,0000,0000,,Then you said...
+Dialogue: 0,0:11:46.47,0:11:48.65,Main,GirlA,0000,0000,0000,,Yumiko's super good!
+Dialogue: 0,0:11:48.65,0:11:50.19,Main,GuyW,0000,0000,0000,,Her voice was really different!
+Dialogue: 0,0:11:50.19,0:11:51.30,Main,GuyW,0000,0000,0000,,That was amazing!
+Dialogue: 0,0:11:51.30,0:11:53.53,Main,Yumiko,0000,0000,0000,,Thank you, thank you.
+Dialogue: 0,0:11:54.74,0:11:55.49,Main,Yumiko,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:58.44,0:12:01.78,Main,sign,0000,0000,0000,,{\fad(1,1002)\fnArial Black\fs12\shad0\pos(310,161.334)\frx18\fry0\c&HB49DBF&\3c&HE9D6E0&}2,000 Minutes' Worth of First Flower Petals
+Dialogue: 0,0:11:58.44,0:12:01.78,Main,sign,0000,0000,0000,,{\fad(1,1002)\frx18\fnArial\fs10\shad0\bord0\an8\pos(324,203.333)\c&HC3C5C6&}Marigold (Utatane Yasumi)
+Dialogue: 0,0:11:58.45,0:11:59.80,Main,GirlE,0000,0000,0000,,It's Watanabe-san!
+Dialogue: 0,0:11:59.80,0:12:02.74,Main,GirlF,0000,0000,0000,,Huh? Isn't that Yumiko's stage name?
+Dialogue: 0,0:12:02.74,0:12:06.07,Main,Kimura,0000,0000,0000,,Now Yuhime is covering Yasu-Yasu's song!
+Dialogue: 0,0:12:13.51,0:12:15.62,Main,GirlA,0000,0000,0000,,Watanabe-san, you're really good!
+Dialogue: 0,0:12:15.62,0:12:17.10,Main,GirlB,0000,0000,0000,,I want to hear more!
+Dialogue: 0,0:12:17.10,0:12:19.82,Main,GirlC,0000,0000,0000,,Please do a duet with Yumiko!
+Dialogue: 0,0:12:19.82,0:12:20.39,Main,Chika,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:20.39,0:12:22.15,Main,Yumiko,0000,0000,0000,,Well, if you insist!
+Dialogue: 0,0:12:22.15,0:12:22.92,Main,Chika,0000,0000,0000,,What?!
+Dialogue: 0,0:12:23.18,0:12:24.26,Main,Yumiko,0000,0000,0000,,All right!
+Dialogue: 0,0:12:24.26,0:12:26.01,Main,Yumiko,0000,0000,0000,,If you have any requests, speak up!
+Dialogue: 0,0:12:26.01,0:12:28.14,Main,Yumiko,0000,0000,0000,,Today only, we'll sing anything you want!
+Dialogue: 0,0:12:28.64,0:12:34.73,Main,sign,0000,0000,0000,,{\fnArial\fs14\fax.3\shad0\b1\pos(421.333,294.667)\frz331.3\3c&H6C7574&}by Yugure Yuhi & Utatane Yasumi
+Dialogue: 0,0:12:28.65,0:12:29.52,Main,Chika,0000,0000,0000,,Hang on!
+Dialogue: 1,0:12:29.52,0:12:32.29,Main,Kimura,0000,0000,0000,,Th-Then "Stand by You"!
+Dialogue: 0,0:12:32.29,0:12:33.35,Main,Yumiko,0000,0000,0000,,Okay.
+Dialogue: 1,0:12:33.66,0:12:39.02,Main,Song,0000,0000,0000,,A song of love, let's sing it...
+Dialogue: 0,0:12:39.02,0:12:44.13,Main,Song,0000,0000,0000,,Until your heart is melting...
+Dialogue: 0,0:12:44.13,0:12:47.57,Main,Song,0000,0000,0000,,See, the melody you had hidden...
+Dialogue: 0,0:12:47.57,0:12:50.02,Main,Song,0000,0000,0000,,...is what I will sing!
+Dialogue: 0,0:12:50.02,0:12:53.58,Main,Song,0000,0000,0000,,This teasing love...
+Dialogue: 0,0:12:54.94,0:12:56.60,Main,Yumiko,0000,0000,0000,,So, Watanabe,
+Dialogue: 0,0:12:56.60,0:13:00.60,Main,Yumiko,0000,0000,0000,,going out with everybody like \Nthis isn't all that bad, right?
+Dialogue: 0,0:13:00.60,0:13:02.23,Main,Chika,0000,0000,0000,,I don't know.
+Dialogue: 0,0:13:02.23,0:13:05.00,Main,Chika,0000,0000,0000,,Being among so many people is draining.
+Dialogue: 0,0:13:05.30,0:13:08.98,Main,Chika,0000,0000,0000,,Compared to this, being with \Njust you is a lot more relaxed.
+Dialogue: 0,0:13:10.95,0:13:13.61,Main,Chika,0000,0000,0000,,Why did you go quiet all of a sudden?
+Dialogue: 0,0:13:13.61,0:13:17.67,Main,Yumiko,0000,0000,0000,,I mean, you're the one\N who said something weird.
+Dialogue: 0,0:13:17.67,0:13:19.43,Main,Chika,0000,0000,0000,,Something weird?
+Dialogue: 0,0:13:19.43,0:13:20.14,Main,Chika,0000,0000,0000,,Oh!
+Dialogue: 0,0:13:20.14,0:13:23.00,Main,Chika,0000,0000,0000,,No, I didn't mean it like that!
+Dialogue: 0,0:13:24.56,0:13:27.11,Main,Chika,0000,0000,0000,,Since I've already embarrassed myself...
+Dialogue: 0,0:13:27.57,0:13:29.99,Main,Chika,0000,0000,0000,,are you free after this?
+Dialogue: 0,0:13:41.57,0:13:43.51,Main,Chika,0000,0000,0000,,So, this is about {\i1}Phantom{\i0}.
+Dialogue: 0,0:13:44.33,0:13:47.96,Main,Chika,0000,0000,0000,,My father is the director.\NI'm his daughter and a voice actress.
+Dialogue: 0,0:13:47.96,0:13:51.29,Main,Chika,0000,0000,0000,,Usually, I would never leverage\N our relationship for anything.
+Dialogue: 0,0:13:51.29,0:13:54.39,Main,Chika,0000,0000,0000,,So I'm only going to say this once.
+Dialogue: 0,0:13:54.91,0:13:59.77,Main,Chika,0000,0000,0000,,If you want, I'll ask my father \Nto make some time for you.
+Dialogue: 0,0:13:59.77,0:14:01.74,Main,Chika,0000,0000,0000,,If you're struggling with your acting,
+Dialogue: 0,0:14:01.74,0:14:06.86,Main,Chika,0000,0000,0000,,talking to him is bound to be helpful.
+Dialogue: 0,0:14:07.34,0:14:08.29,Main,Yumiko,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:14:08.29,0:14:11.75,Main,Yumiko,0000,0000,0000,,I already went to talk to Director Kamishiro.
+Dialogue: 0,0:14:11.75,0:14:12.82,Main,Chika,0000,0000,0000,,What?!
+Dialogue: 0,0:14:12.82,0:14:15.60,Main,Chika,0000,0000,0000,,My dad is super busy right now!
+Dialogue: 0,0:14:15.60,0:14:18.08,Main,Yumiko,0000,0000,0000,,Well, yeah, I used some connections...
+Dialogue: 0,0:14:19.16,0:14:20.36,Main,Chika,0000,0000,0000,,There it is!
+Dialogue: 0,0:14:20.36,0:14:23.18,Main,Chika,0000,0000,0000,,I really hate that side of you!
+Dialogue: 0,0:14:23.18,0:14:24.43,Main,Chika,0000,0000,0000,,Sheesh!
+Dialogue: 0,0:14:24.43,0:14:26.17,Main,Chika,0000,0000,0000,,Then fine! This is next!
+Dialogue: 0,0:14:26.17,0:14:26.87,Main,Chika,0000,0000,0000,,For you!
+Dialogue: 0,0:14:26.87,0:14:30.44,Main,Yumiko,0000,0000,0000,,Huh? I didn't bring you anything...
+Dialogue: 0,0:14:30.44,0:14:32.64,Main,Chika,0000,0000,0000,,It's fine! Just take it!
+Dialogue: 0,0:14:32.64,0:14:33.97,Main,Yumiko,0000,0000,0000,,Thank you...
+Dialogue: 0,0:14:36.38,0:14:38.89,Main,Yumiko,0000,0000,0000,,Um, what is this?
+Dialogue: 0,0:14:38.89,0:14:41.40,Main,Chika,0000,0000,0000,,A Blu-ray bundle of Kamishiro anime!
+Dialogue: 0,0:14:41.40,0:14:44.31,Main,Chika,0000,0000,0000,,I picked the series that are \Nthe closest to {\i1}Phantom{\i0}
+Dialogue: 0,0:14:44.31,0:14:46.74,Main,Chika,0000,0000,0000,,in terms of worldview and interpersonal drama!
+Dialogue: 0,0:14:46.74,0:14:48.94,Main,Chika,0000,0000,0000,,I guarantee they'll be useful!
+Dialogue: 0,0:14:48.94,0:14:51.11,Main,Chika,0000,0000,0000,,You can borrow them,\Nso make sure you watch them!
+Dialogue: 0,0:14:51.11,0:14:55.60,Main,Yumiko,0000,0000,0000,,A-Ah, that's... Yeah.
+Dialogue: 0,0:14:55.60,0:14:57.96,Main,Yumiko,0000,0000,0000,,This will definitely be useful.
+Dialogue: 0,0:14:57.96,0:14:58.84,Main,Yumiko,0000,0000,0000,,Thank you.
+Dialogue: 0,0:14:58.84,0:15:01.19,Main - Top,Chika,0000,0000,0000,,I've said this before too,
+Dialogue: 0,0:15:01.19,0:15:03.55,Main - Top,Chika,0000,0000,0000,,but Kamishiro's shows\Naren't just about the robots.
+Dialogue: 0,0:15:01.63,0:15:04.56,Main - Italics,Yumiko(m),0000,0000,0000,,I thought it was a Christmas present.
+Dialogue: 0,0:15:03.55,0:15:06.14,Main - Top,Chika,0000,0000,0000,,The interpersonal drama is superb, and...
+Dialogue: 0,0:15:04.56,0:15:06.09,Main - Italics,Yumiko(m),0000,0000,0000,,But I'm grateful.
+Dialogue: 0,0:15:06.09,0:15:07.85,Main - Italics,Yumiko(m),0000,0000,0000,,Even if she's a bit annoying.
+Dialogue: 0,0:15:08.25,0:15:11.35,Main - Italics,Yumiko(m),0000,0000,0000,,If she'd tried to give me acting advice,
+Dialogue: 0,0:15:11.35,0:15:13.64,Main - Italics,Yumiko(m),0000,0000,0000,,I bet I would have snapped at her.
+Dialogue: 0,0:15:14.06,0:15:17.60,Main - Italics,Yumiko(m),0000,0000,0000,,But this is Watanabe's way\Nof trying to help me
+Dialogue: 0,0:15:17.60,0:15:20.01,Main - Italics,Yumiko(m),0000,0000,0000,,without crossing the line.
+Dialogue: 0,0:15:20.44,0:15:24.15,Main,Yumiko,0000,0000,0000,,Because you can't make anime by yourself.
+Dialogue: 0,0:15:25.06,0:15:26.33,Main,Chika,0000,0000,0000,,Did you say something?
+Dialogue: 0,0:15:26.76,0:15:27.95,Main,Yumiko,0000,0000,0000,,Nothing.
+Dialogue: 0,0:15:28.46,0:15:31.25,Main,Yumiko,0000,0000,0000,,Anyway, I owe you for the present.
+Dialogue: 0,0:15:31.25,0:15:34.75,Main,Yumiko,0000,0000,0000,,Watanabe, I'll treat you to something tasty.
+Dialogue: 0,0:15:34.75,0:15:35.86,Main,Chika,0000,0000,0000,,Tasty?
+Dialogue: 0,0:15:39.30,0:15:42.55,Main,Yumiko,0000,0000,0000,,Hey, Onee-chan, you still haven't decided?
+Dialogue: 0,0:15:42.55,0:15:44.70,Main,Chika,0000,0000,0000,,This is a precious opportunity.
+Dialogue: 0,0:15:44.70,0:15:46.54,Main,Chika,0000,0000,0000,,I don't want to make any mistakes.
+Dialogue: 0,0:15:46.54,0:15:49.44,Main,Chika,0000,0000,0000,,I don't want to have regrets, like,
+Dialogue: 0,0:15:49.44,0:15:51.59,Main,Chika,0000,0000,0000,,"Oh, no. I should have \Npicked this one instead!"
+Dialogue: 0,0:15:51.59,0:15:54.77,Main,Chika,0000,0000,0000,,I have to do everything in my power\N to make this a success.
+Dialogue: 0,0:15:54.77,0:15:57.18,Main,Yumiko,0000,0000,0000,,Talk about heavy...
+Dialogue: 0,0:15:57.18,0:15:59.51,Main,Yumiko,0000,0000,0000,,At least narrow it down to two choices.
+Dialogue: 0,0:15:59.51,0:16:02.37,Main,Yumiko,0000,0000,0000,,And I'll get whatever you don't.
+Dialogue: 0,0:16:02.37,0:16:03.81,Main,Yumiko,0000,0000,0000,,If we share both,
+Dialogue: 0,0:16:03.81,0:16:06.61,Main,Yumiko,0000,0000,0000,,you at least get to try two things.
+Dialogue: 0,0:16:07.88,0:16:09.94,Main,Chika,0000,0000,0000,,I get nervous when you're nice,
+Dialogue: 0,0:16:09.94,0:16:12.33,Main,Chika,0000,0000,0000,,because it feels like you're up to something.
+Dialogue: 0,0:16:12.33,0:16:13.53,Main,Yumiko,0000,0000,0000,,You little...
+Dialogue: 0,0:16:18.62,0:16:21.76,Main,Yumiko,0000,0000,0000,,Are you sure the extra whipped \Ncream was a good idea?
+Dialogue: 0,0:16:22.79,0:16:25.05,Main,Chika,0000,0000,0000,,I like sweet things,
+Dialogue: 0,0:16:25.05,0:16:27.17,Main,Chika,0000,0000,0000,,so I wanted to have plenty.
+Dialogue: 0,0:16:27.17,0:16:28.25,Main,Chika,0000,0000,0000,,Now, let's dig in.
+Dialogue: 0,0:16:41.72,0:16:44.20,Main,Chika,0000,0000,0000,,Sato, you can have my cream...
+Dialogue: 0,0:16:44.20,0:16:44.96,Main,Yumiko,0000,0000,0000,,Don't want it.
+Dialogue: 0,0:16:44.96,0:16:46.20,Main,Yumiko,0000,0000,0000,,I told you so.
+Dialogue: 0,0:16:46.55,0:16:48.86,Main,Chika,0000,0000,0000,,And I chose so carefully...
+Dialogue: 0,0:16:48.86,0:16:51.03,Main,Chika,0000,0000,0000,,My precious pancakes...
+Dialogue: 0,0:16:51.03,0:16:53.19,Main,Yumiko,0000,0000,0000,,Don't worry. We'll come back again.
+Dialogue: 0,0:17:06.36,0:17:08.27,Main,Yumiko's Mom,0000,0000,0000,,Yumiko, your alarm!
+Dialogue: 0,0:17:08.68,0:17:11.55,Main,Yumiko's Mom,0000,0000,0000,,Yumiko! Hold on a second!
+Dialogue: 0,0:17:11.55,0:17:13.04,Main,Yumiko,0000,0000,0000,,What is it, Mom?
+Dialogue: 0,0:17:13.76,0:17:17.37,Main,Yumiko's Mom,0000,0000,0000,,Just put on a smile, okay?
+Dialogue: 0,0:17:18.00,0:17:20.02,Main,Yumiko's Mom,0000,0000,0000,,You cutie pie!
+Dialogue: 0,0:17:20.33,0:17:21.35,Main,Yumiko's Mom,0000,0000,0000,,It'll be fine.
+Dialogue: 0,0:17:21.35,0:17:22.97,Main,Yumiko's Mom,0000,0000,0000,,Get out there and stand tall.
+Dialogue: 0,0:17:22.97,0:17:25.00,Main,Yumiko's Mom,0000,0000,0000,,You worked so hard.
+Dialogue: 0,0:17:25.00,0:17:26.51,Main,Yumiko's Mom,0000,0000,0000,,I'm sure it'll pay off.
+Dialogue: 0,0:17:26.51,0:17:29.11,Main,Yumiko,0000,0000,0000,,Yeah. Thanks, Mom.
+Dialogue: 0,0:17:29.39,0:17:33.66,Main,Yumiko's Mom,0000,0000,0000,,Honestly, if you fail after working that hard,\Nyou're not cut out for voice acting.
+Dialogue: 0,0:17:33.66,0:17:34.77,Main,Yumiko,0000,0000,0000,,Uh, Mom...
+Dialogue: 0,0:17:38.46,0:17:39.36,Main,Kagasaki,0000,0000,0000,,Yumiko!
+Dialogue: 0,0:17:40.09,0:17:42.66,Main,Yumiko,0000,0000,0000,,Kagasaki-san, you came.
+Dialogue: 0,0:17:42.66,0:17:45.31,Main,Kagasaki,0000,0000,0000,,The end-of-year marathon is over.
+Dialogue: 0,0:17:45.31,0:17:46.72,Main,Kagasaki,0000,0000,0000,,Let's go.
+Dialogue: 0,0:17:47.03,0:17:49.43,Main,Kagasaki,0000,0000,0000,,It's time to show off your hard work.
+Dialogue: 0,0:17:49.43,0:17:52.11,Main,Kagasaki,0000,0000,0000,,Ringo-chan is watching over you.
+Dialogue: 0,0:17:53.61,0:17:54.33,Main,Yumiko,0000,0000,0000,,Yeah.
+Dialogue: 0,0:17:54.72,0:17:55.72,Main,Yumiko,0000,0000,0000,,Thank you.
+Dialogue: 0,0:18:03.76,0:18:05.14,Main,Yumiko,0000,0000,0000,,You scared me.
+Dialogue: 0,0:18:05.14,0:18:07.02,Main,Yumiko,0000,0000,0000,,Why didn't you say anything?
+Dialogue: 0,0:18:07.02,0:18:10.52,Main,Chika,0000,0000,0000,,Just so you know, the door \Nmade a sound when I came in,
+Dialogue: 0,0:18:10.52,0:18:12.40,Main,Chika,0000,0000,0000,,and I also greeted you.
+Dialogue: 0,0:18:12.40,0:18:14.45,Main,Chika,0000,0000,0000,,You're the one who ignored me.
+Dialogue: 0,0:18:14.45,0:18:16.79,Main,Yumiko,0000,0000,0000,,What? No freaking way.
+Dialogue: 0,0:18:16.79,0:18:17.95,Main,Yumiko,0000,0000,0000,,I would've noticed.
+Dialogue: 0,0:18:17.95,0:18:19.65,Main,Chika,0000,0000,0000,,Well, you didn't.
+Dialogue: 0,0:18:19.65,0:18:21.75,Main,Chika,0000,0000,0000,,You were too focused on that.
+Dialogue: 0,0:18:21.74,0:18:24.87,Main,Book,0000,0000,0000,,{\fnArial\fs10\b1\an8\shad0\c&H09260E&\3c&H8252A3&\4c&H2B5E3F&\move(226,135.333,226,285.333)\frx346\fry4}Illusionary Mecha Soldier Phantom\N{\fs8}Episode 12
+Dialogue: 0,0:18:25.24,0:18:26.58,Main,Yumiko,0000,0000,0000,,Watanabe.
+Dialogue: 0,0:18:26.58,0:18:27.51,Main,Chika,0000,0000,0000,,What?
+Dialogue: 0,0:18:27.97,0:18:29.80,Main,Yumiko,0000,0000,0000,,I don't like you.
+Dialogue: 0,0:18:29.80,0:18:31.20,Main,Chika,0000,0000,0000,,I'm aware.
+Dialogue: 0,0:18:31.20,0:18:34.63,Main,Yumiko,0000,0000,0000,,So nothing pisses me off more \Nthan letting you down.
+Dialogue: 0,0:18:36.33,0:18:37.54,Main,Yumiko,0000,0000,0000,,I can't take it.
+Dialogue: 0,0:18:38.01,0:18:39.73,Main,Yumiko,0000,0000,0000,,I can't stand it at all.
+Dialogue: 0,0:18:40.68,0:18:44.26,Main,Yumiko,0000,0000,0000,,So I refuse to leave you disappointed.
+Dialogue: 0,0:18:45.98,0:18:47.98,Main,Chika,0000,0000,0000,,I can't wait to see this.
+Dialogue: 0,0:18:48.38,0:18:49.12,Main,Yumiko,0000,0000,0000,,Good.
+Dialogue: 0,0:18:51.10,0:18:52.33,Main,Mori,0000,0000,0000,,Sakuraba!
+Dialogue: 0,0:18:52.33,0:18:53.87,Main,Mori,0000,0000,0000,,Hey, what's going on?!
+Dialogue: 0,0:18:53.87,0:18:55.23,Main,Ono,0000,0000,0000,,This is horrible.
+Dialogue: 0,0:18:55.23,0:18:56.94,Main,Ono,0000,0000,0000,,Requesting immediate backup!
+Dialogue: 0,0:18:56.94,0:18:58.65,Main,Ono,0000,0000,0000,,At this rate, Sakuraba's...
+Dialogue: 0,0:19:00.67,0:19:01.81,Main,Mori,0000,0000,0000,,I know!
+Dialogue: 0,0:19:01.81,0:19:03.17,Main,Mori,0000,0000,0000,,Sakuraba!
+Dialogue: 0,0:19:03.17,0:19:04.81,Flashback - Italics,Kagasaki,0000,0000,0000,,Don't try to act.
+Dialogue: 0,0:19:04.81,0:19:05.73,Flashback - Italics,Kagasaki,0000,0000,0000,,Summon her.
+Dialogue: 0,0:19:10.67,0:19:14.99,Main,Yumiko,0000,0000,0000,,Well? How do you like being stepped on,\Npowerless to do anything?
+Dialogue: 0,0:19:14.99,0:19:19.25,Main,Yumiko,0000,0000,0000,,This kind of humiliation \Nmust be new for you.
+Dialogue: 0,0:19:19.25,0:19:20.81,Main,Yumiko,0000,0000,0000,,Once upon a time,
+Dialogue: 0,0:19:20.81,0:19:27.05,Main,Yumiko,0000,0000,0000,,this is how you made me feel\N{\i1}over{\i0} and {\i1}over{\i0} and {\i1}over{\i0}!
+Dialogue: 0,0:19:28.84,0:19:29.51,Main,Sugishita,0000,0000,0000,,All right.
+Dialogue: 0,0:19:29.51,0:19:31.43,Main - Italics,Sugishita,0000,0000,0000,,One moment, please.
+Dialogue: 0,0:19:34.32,0:19:35.66,Main - Italics,Sugishita,0000,0000,0000,,All good.
+Dialogue: 0,0:19:35.66,0:19:37.51,Main - Italics,Sugishita,0000,0000,0000,,Next scene.
+Dialogue: 0,0:19:39.03,0:19:41.99,Main - Italics,Sugishita,0000,0000,0000,,Don't let your guard down, Utatane-san.
+Dialogue: 0,0:19:41.99,0:19:44.18,Main - Italics,Sugishita,0000,0000,0000,,We're just getting started.
+Dialogue: 0,0:19:44.18,0:19:46.21,Main,Yumiko,0000,0000,0000,,Ah, I-I'm sorry.
+Dialogue: 0,0:19:48.52,0:19:51.27,Main - Italics,Yumiko(m),0000,0000,0000,,Oh, that was a joke...
+Dialogue: 0,0:19:51.27,0:19:52.90,Main,Hoshizora,0000,0000,0000,,Good for you.
+Dialogue: 0,0:19:52.90,0:19:54.02,Main,Yumiko,0000,0000,0000,,Thank you.
+Dialogue: 0,0:19:54.02,0:19:56.26,Main - Italics,Sugishita,0000,0000,0000,,We'll continue from shot 105.
+Dialogue: 0,0:19:56.62,0:19:57.39,Main,Yumiko,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:19:58.33,0:20:00.77,Main,Fujimoto,0000,0000,0000,,You've gotten quite bit better.
+Dialogue: 0,0:20:00.77,0:20:01.85,Main,Fujimoto,0000,0000,0000,,That's a load off.
+Dialogue: 0,0:20:01.85,0:20:03.48,Main,Hoshizora,0000,0000,0000,,Really and truly.
+Dialogue: 0,0:20:03.48,0:20:05.96,Main,Hoshizora,0000,0000,0000,,You've come a long way in such a short time.
+Dialogue: 0,0:20:05.96,0:20:07.36,Main,Hoshizora,0000,0000,0000,,You must have worked hard.
+Dialogue: 0,0:20:07.36,0:20:11.14,Main,Fujimoto,0000,0000,0000,,I didn't know what I'd do\N if we faced another retake hell.
+Dialogue: 0,0:20:11.14,0:20:13.58,Main,Fujimoto,0000,0000,0000,,Man, what a relief!
+Dialogue: 0,0:20:13.58,0:20:14.81,Main,Sugishita,0000,0000,0000,,Utatane-san.
+Dialogue: 0,0:20:14.81,0:20:16.53,Main,Yumiko,0000,0000,0000,,Yes, sir?
+Dialogue: 0,0:20:16.53,0:20:18.36,Main,Sugishita,0000,0000,0000,,You did well today.
+Dialogue: 0,0:20:18.36,0:20:20.15,Main,Sugishita,0000,0000,0000,,Your acting was good.
+Dialogue: 0,0:20:20.15,0:20:21.90,Main,Sugishita,0000,0000,0000,,Night and day compared to last time.
+Dialogue: 0,0:20:21.90,0:20:22.88,Main,Sugishita,0000,0000,0000,,However...
+Dialogue: 0,0:20:23.33,0:20:24.85,Main,Yumiko,0000,0000,0000,,H-However?
+Dialogue: 0,0:20:24.85,0:20:27.37,Main,Sugishita,0000,0000,0000,,Don't get complacent now.
+Dialogue: 0,0:20:27.37,0:20:29.48,Main,Sugishita,0000,0000,0000,,You should be able to do more.
+Dialogue: 0,0:20:29.48,0:20:31.33,Main,Sugishita,0000,0000,0000,,One tier higher...
+Dialogue: 0,0:20:31.33,0:20:34.07,Main,Sugishita,0000,0000,0000,,{\i1}That's{\i0} the kind of performance we want.
+Dialogue: 0,0:20:34.53,0:20:36.28,Main,Yumiko,0000,0000,0000,,One tier higher...
+Dialogue: 0,0:20:37.19,0:20:39.85,Main,Yumiko,0000,0000,0000,,That means I'm still hitting a wall.
+Dialogue: 0,0:20:40.13,0:20:41.04,Main,Sugishita,0000,0000,0000,,Correct.
+Dialogue: 0,0:20:41.04,0:20:43.90,Main,Sugishita,0000,0000,0000,,Your performance today was passable.
+Dialogue: 0,0:20:43.90,0:20:46.43,Main,Sugishita,0000,0000,0000,,However, it's a long way from being perfect.
+Dialogue: 0,0:20:46.43,0:20:49.44,Main,Sugishita,0000,0000,0000,,You need to rise above where you are now.
+Dialogue: 0,0:20:50.02,0:20:53.26,Main,Sugishita,0000,0000,0000,,That's what we're all hoping for.
+Dialogue: 0,0:20:54.76,0:20:56.65,Main,Yumiko,0000,0000,0000,,Um, Sugishita-san...
+Dialogue: 0,0:20:57.02,0:21:00.90,Main,Yumiko,0000,0000,0000,,Would it be possible for me to rerecord\N my lines from last episode?
+Dialogue: 0,0:21:01.24,0:21:04.05,Main,Yumiko,0000,0000,0000,,Last time went terribly for me.
+Dialogue: 0,0:21:04.05,0:21:07.64,Main,Yumiko,0000,0000,0000,,My performance was neither\Nsatisfactory nor acceptable.
+Dialogue: 0,0:21:07.64,0:21:10.38,Main,Yumiko,0000,0000,0000,,But now I can do better.
+Dialogue: 0,0:21:10.38,0:21:13.65,Main,Yumiko,0000,0000,0000,,I think I can bring out Shirayuri much more.
+Dialogue: 0,0:21:14.97,0:21:16.18,Main,Sugishita,0000,0000,0000,,Very well.
+Dialogue: 0,0:21:17.02,0:21:18.54,Main,Chika,0000,0000,0000,,In that case,
+Dialogue: 0,0:21:19.08,0:21:20.63,Main,Chika,0000,0000,0000,,I'll be staying as well.
+Dialogue: 0,0:21:20.63,0:21:23.48,Main,Fujimoto,0000,0000,0000,,Oh, Yugure-san is staying?
+Dialogue: 0,0:21:23.48,0:21:25.75,Main,Fujimoto,0000,0000,0000,,Then maybe I'll stay too.
+Dialogue: 0,0:21:25.75,0:21:27.74,Main,Fujimoto,0000,0000,0000,,Gotta act like a senpai from time to time.
+Dialogue: 0,0:21:27.74,0:21:30.73,Main,Hoshizora,0000,0000,0000,,Then I'll show my senpai side as well!
+Dialogue: 0,0:21:30.73,0:21:32.95,Main,Hoshizora,0000,0000,0000,,Let's make something good together.
+Dialogue: 0,0:21:32.95,0:21:34.16,Main,Yumiko,0000,0000,0000,,You guys...
+Dialogue: 0,0:21:34.16,0:21:35.90,Main,Ono,0000,0000,0000,,Good work today.
+Dialogue: 0,0:21:35.90,0:21:37.40,Main,Mori,0000,0000,0000,,Good work.
+Dialogue: 0,0:21:37.40,0:21:39.37,Main,All,0000,0000,0000,,Good work!
+Dialogue: 0,0:21:41.61,0:21:44.56,Main - Italics,Yumiko(m),0000,0000,0000,,Anyway, I've got my work cut out for me.
+Dialogue: 0,0:21:46.65,0:21:49.69,Main,Yumiko,0000,0000,0000,,Thank you. The Blu-rays were helpful.
+Dialogue: 0,0:21:49.69,0:21:52.21,Main,Chika,0000,0000,0000,,No, today's performance was all your—
+Dialogue: 0,0:21:52.21,0:21:53.42,Main - Italics,Sugishita,0000,0000,0000,,We'll begin recording now.
+Dialogue: 0,0:21:58.04,0:22:00.99,Main - Italics,Yumiko(m),0000,0000,0000,,There's still a wall I have to overcome.
+Dialogue: 0,0:22:01.28,0:22:03.76,Main - Italics,Yumiko(m),0000,0000,0000,,I need to climb even higher.
+Dialogue: 0,0:23:34.97,0:23:39.97,Main,sign,0000,0000,0000,,{\an3\fnArial Black\fs16\bord1\c&HFAFBF7&\3c&H232526&\pos(609.285,315.143)\4c&H232526&}#10 Yuhi and Yasumi and Mekuru and Otome
+Dialogue: 0,0:23:36.39,0:23:39.10,Main - Top,both,0000,0000,0000,,"Yuhi and Yasumi and Mekuru and Otome"!
+
+ 
